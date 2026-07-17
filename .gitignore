@@ -1,0 +1,13 @@
+# .DS_Store es una carpeta de archivos temporales del mac que no me interesa commitear
+**/.DS_store 
+# <**/> indica que no importa dónde se cree esa carpeta en el proyecto, git la ignre.
+
+#El caché de python tampoco nos interesa commitearlo
+*.pyc 
+# *.pyc = cualquier archivo de caché de py
+
+# Contraseñas (archivos .env) y entornos virtuales (carpetas venv. El "/" es para indicar que hablamos de una carpeta)
+.env
+.venv/
+#recordar que el . antes de los nombres de los archivos y carpetas es por la convención de que, al tener un punto al inicio, se consideran archivos ocultos
+
