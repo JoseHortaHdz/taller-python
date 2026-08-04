@@ -1,6 +1,0 @@
-dos.txt
-inventario.txt
-nota1.txt
-nota10.txt
-nota2.txt
-solo_txt.txt
